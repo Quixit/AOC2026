@@ -54,7 +54,6 @@ while (instructionCount.Any())
         if (instructionCount.ContainsKey(item.Key))
         {
             instructionCount[item.Key] --;
-            Console.WriteLine(item.Value);
             total += item.Value;
             
             if (instructionCount[item.Key] == 0)
