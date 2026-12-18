@@ -16,7 +16,7 @@ for (var y = 0; y < input.Length; y++)
                 if (y + i >= input.Length || x + i >= input[0].Length)
                     break;
                 
-                if (input[y + i][x] == '#' && input[y + i][x + 1] == '#' && input[y + i][x] == '#')
+                if (input[y + i][x] == '#' && input[y][x + i] == '#' && input[y + i][x + i] == '#')
                 {
                     count++; 
                 }
